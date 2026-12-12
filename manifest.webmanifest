@@ -1,0 +1,12 @@
+{
+  "name":"FORMA CAD Studio",
+  "short_name":"FORMA CAD",
+  "description":"Slovenské CAD štúdio s knižnicou DXF, 3D prehliadkou a tepelnými stratami.",
+  "lang":"sk","id":"./","start_url":"./","scope":"./",
+  "display":"standalone","background_color":"#edf1ef","theme_color":"#102f47",
+  "icons":[
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"mask-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
